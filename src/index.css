@@ -1,0 +1,32 @@
+:root {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+  color: #15231f;
+  background: #f3f6ef;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --ink: #14221e;
+  --muted: #68746f;
+  --paper: #f5f7f1;
+  --paper-2: #e9eee5;
+  --navy: #0b1715;
+  --navy-2: #10221e;
+  --line: rgba(20, 34, 30, 0.13);
+  --teal: #26c6a6;
+  --teal-dark: #087b67;
+  --lime: #c8f36b;
+  --amber: #ffb85c;
+  --white: #ffffff;
+  --serif: "Songti SC", "STSong", Georgia, serif;
+  --mono: "SFMono-Regular", "Roboto Mono", Consolas, monospace;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: var(--paper); }
+button, a { font: inherit; }
+button { cursor: pointer; }
+a { color: inherit; }
+::selection { background: var(--lime); color: var(--ink); }
+#root { min-height: 100vh; }
